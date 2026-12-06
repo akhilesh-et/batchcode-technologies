@@ -1,0 +1,21 @@
+import Hero from "@/components/sections/Hero";
+import Services from "@/components/sections/Services";
+import About from "@/components/sections/About";
+import Portfolio from "@/components/sections/Portfolio";
+import Process from "@/components/sections/Process";
+import Pricing from "@/components/sections/Pricing";
+import Contact from "@/components/sections/Contact";
+
+export default function HomePageContent() {
+  return (
+    <main id="main-content">
+      <Hero />
+      <Services />
+      <About />
+      <Portfolio />
+      <Process />
+      <Pricing />
+      <Contact />
+    </main>
+  );
+}
